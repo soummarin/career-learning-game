@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797531011802,
+      "tag": "0000_restrict_private_profiles_preserve_guild_rankings",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797606773111,
+      "tag": "0001_atomic_shop_purchases",
+      "breakpoints": true
+    }
+  ]
+}
