@@ -1,0 +1,640 @@
+{
+  "nav": {
+    "open": "Ouvrir la navigation",
+    "world_map": "Carte du Monde",
+    "story": "Mode Histoire",
+    "quests": "Tableau des Quêtes",
+    "skill_tree": "Arbre de Compétences",
+    "boss_battles": "Combats de Boss",
+    "mentor": "Mentor IA",
+    "history": "Chronique",
+    "guilds": "Guildes",
+    "inventory": "Inventaire",
+    "achievements": "Succès",
+    "analytics": "Statistiques",
+    "shop": "Boutique",
+    "settings": "Paramètres",
+    "profile": "Profil"
+  },
+  "topbar": {
+    "level": "Niveau",
+    "xp_to_next": "XP au suivant",
+    "streak": "SÉRIE",
+    "notifications": "Notifications",
+    "sign_out": "Déconnexion"
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "buy": "Acheter",
+    "owned": "Possédé",
+    "locked": "Verrouillé",
+    "unlocked": "Débloqué",
+    "loading": "Chargement…"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "subtitle": "Personnalise ton héros, ta langue et ta confidentialité.",
+    "account": "Compte",
+    "display_name": "Nom affiché",
+    "career_goal": "Objectif de carrière",
+    "dream_job": "Métier de rêve",
+    "language": "Langue",
+    "notifications": "Notifications",
+    "mentor_memory": "Mémoire du Mentor",
+    "clear_memory": "Effacer la mémoire de l'Oracle",
+    "danger_zone": "Zone Dangereuse",
+    "delete_account": "Supprimer mon compte",
+    "delete_confirm": "Êtes-vous absolument certain ? Cette action est irréversible.",
+    "saved": "Profil mis à jour",
+    "memory_cleared": "Mémoire effacée",
+    "memory_failed": "Impossible d’effacer la mémoire. Réessaie.",
+    "deleted": "Compte supprimé. Adieu, voyageur.",
+    "delete_failed": "Suppression impossible",
+    "eyebrow": "Forge personnelle",
+    "memory_empty": "L’Oracle n’a encore aucun souvenir.",
+    "tour_title": "Tour guidé",
+    "tour_description": "Redécouvre les mécaniques de CareerQuest étape par étape.",
+    "restart_tour": "Relancer le tour",
+    "delete_warning": "La suppression efface définitivement ton héros, ta saga et tous tes loots. Impossible à annuler.",
+    "notif_types": {
+      "level_up": "Niveau supérieur",
+      "achievement": "Succès débloqué",
+      "boss": "Boss vaincu",
+      "chapter": "Chapitre terminé",
+      "perk": "Talent débloqué"
+    }
+  },
+  "shop": {
+    "title": "Boutique d’or",
+    "subtitle": "Échange ton or contre boosts, titres et reliques rares.",
+    "price": "Prix",
+    "insufficient": "Or insuffisant",
+    "eyebrow": "Marché des reliques",
+    "success": "Achat effectué — gloire à toi",
+    "failed": "Achat impossible",
+    "equip": "Équiper",
+    "unequip": "Équipé",
+    "kinds": {
+      "boost": "Boost",
+      "title": "Titre",
+      "cosmetic": "Cosmétique"
+    }
+  },
+  "achievements": {
+    "title": "Succès",
+    "subtitle": "Trace ton ascension légendaire.",
+    "unlocked": "{{count}} / {{total}} débloqués",
+    "eyebrow": "Panthéon des héros"
+  },
+  "analytics": {
+    "title": "Statistiques",
+    "subtitle": "Visualise ta progression au fil des jours.",
+    "eyebrow": "Le grimoire des chiffres",
+    "daily": "XP par jour · 30 jours",
+    "cumulative": "XP cumulatif",
+    "kingdoms": "Quêtes par royaume",
+    "empty": "Aucune quête terminée.",
+    "heatmap": "Activité · 90 jours"
+  },
+  "quests": {
+    "eyebrow": "Tableau des quêtes",
+    "title": "Accepte ta prochaine mission",
+    "subtitle": "Quêtes quotidiennes, hebdomadaires et légendaires. Chaque réussite apporte XP, butin et réputation.",
+    "regenerate": "Régénérer le parcours",
+    "recommended": "Prochain objectif recommandé",
+    "roadmap_progress": "Progression du parcours",
+    "active": "Actives",
+    "ready": "Prêtes",
+    "done": "Terminées",
+    "oracle_hint": "Le parcours de l’Oracle évolue. Régénère-le lorsque ton objectif change.",
+    "advance": "Avancer",
+    "claim": "Récupérer",
+    "percent_complete": "{{count}} % terminé",
+    "tier": "Palier",
+    "active_title": "Quêtes actives",
+    "empty": "Aucune quête active. Génère ton parcours pour commencer ton aventure.",
+    "progress": "Progression",
+    "open_count": "{{count}} en cours",
+    "open": "En cours",
+    "ready_claim": "Récompense disponible",
+    "heatmap": "Activité des royaumes"
+  },
+  "inventory": {
+    "eyebrow": "Le coffre",
+    "title": "Inventaire",
+    "subtitle": "Trophées de quêtes et potions à équiper : un seul boost actif à la fois.",
+    "active_boost": "Boost actif",
+    "deactivate": "Désactiver",
+    "empty_title": "Coffre vide",
+    "empty": "Termine une quête active pour obtenir ton premier trophée ou un boost.",
+    "all": "Tous",
+    "trophies": "Trophées",
+    "boosts": "Boosts",
+    "active": "Actif",
+    "activate": "Activer"
+  },
+  "rarity": {
+    "common": "Commun",
+    "rare": "Rare",
+    "epic": "Épique",
+    "legendary": "Légendaire"
+  },
+  "history": {
+    "eyebrow": "Chronique",
+    "title": "La chronique de ton héros",
+    "subtitle": "Chaque gain d’XP, chaque quête et chaque récompense, gravés dans la forge.",
+    "total_xp": "XP total",
+    "claims": "Quêtes récompensées",
+    "levels": "Niveaux gagnés",
+    "gold": "Bilan en or",
+    "chronicle": "Chronique",
+    "empty": "Aucun exploit pour le moment. Récupère une récompense de quête pour écrire ton premier chapitre.",
+    "entries": "{{count}} événements",
+    "quest_claimed": "Récompense de quête",
+    "level_up": "Niveau supérieur",
+    "boss_victory": "Boss vaincu",
+    "achievement": "Succès",
+    "perk_unlock": "Talent débloqué",
+    "shop_purchase": "Achat"
+  },
+  "shell": {
+    "forge": "Forge des héros",
+    "my_profile": "Mon profil",
+    "customize": "Personnaliser mon héros",
+    "daily_flame": "Flamme quotidienne",
+    "days": "{{count}} jours",
+    "ignite": "Termine une quête pour l’allumer",
+    "keep_flame": "Reviens chaque jour pour garder la flamme"
+  },
+  "notifications": {
+    "mark_all": "Tout lire",
+    "empty": "Aucune nouvelle prophétie."
+  },
+  "tour": {
+    "steps": {
+      "step0": {
+        "title": "Bienvenue dans CareerQuest",
+        "body": "Ton parcours pro devient un RPG. Chaque royaume représente un domaine à conquérir — Frontend, IA, Cloud, Cyber… Ta carrière = ton aventure."
+      },
+      "step1": {
+        "title": "Mode Histoire",
+        "body": "L’Oracle a tissé une histoire épique à partir de ton objectif de carrière et de ton métier de rêve. Chaque chapitre te rapproche de ta destinée."
+      },
+      "step2": {
+        "title": "Tableau des quêtes",
+        "body": "Tes missions quotidiennes. Termine-les pour gagner XP, or et débloquer des talents. Le prochain objectif recommandé est mis en avant."
+      },
+      "step3": {
+        "title": "Arbre de compétences",
+        "body": "Investis tes points de compétence pour débloquer des talents dans les branches Forge, Oracle et Ombre. Renforce ton héros et ses récompenses."
+      },
+      "step4": {
+        "title": "Combats de boss",
+        "body": "Défie les boss légendaires pour prouver ta maîtrise. Récompenses massives, butins rares et titres uniques t’attendent."
+      },
+      "step5": {
+        "title": "L’Oracle (Mentor IA)",
+        "body": "Ton mentor IA se souvient de toi. Pose-lui des questions, demande-lui des conseils. Il adapte ses réponses à ton parcours."
+      },
+      "step6": {
+        "title": "Inventaire et boutique",
+        "body": "Collectionne butins, boosts et titres. Active un boost à la fois pour amplifier tes gains d’XP ou d’or."
+      },
+      "step7": {
+        "title": "Prêt à forger ton destin ?",
+        "body": "Suis ta progression grâce aux statistiques et aux succès. Ta saga commence maintenant. Fais-en une légende."
+      }
+    },
+    "cta": {
+      "action0": "Voir mon histoire",
+      "action1": "Ouvrir le journal",
+      "action2": "Voir l'arbre",
+      "action3": "Affronter un boss",
+      "action4": "Parler à l'Oracle",
+      "action5": "Ouvrir l'inventaire"
+    },
+    "skip": "Passer",
+    "back": "Retour",
+    "start": "Commencer",
+    "next": "Suivant",
+    "close": "Fermer le tour",
+    "step": "Étape {{count}}"
+  },
+  "world": {
+    "welcome": "Bon retour, {{name}}",
+    "title": "Carte du monde",
+    "subtitle": "Choisis un royaume pour poursuivre ton ascension. Chaque royaume forge des compétences différentes.",
+    "adventurer": "Aventurier",
+    "sealed": "Scellé jusqu’au niveau {{level}}",
+    "conquered": "Conquis",
+    "mastery": "{{count}} % de maîtrise",
+    "enter": "Entrer",
+    "domain": "Domaine {{number}}",
+    "recent": "Butins récents",
+    "empty": "Aucun butin. Termine une quête pour obtenir ton premier trophée."
+  },
+  "kingdoms": {
+    "frontend": "Royaume Frontend",
+    "ai": "Empire de l’IA",
+    "cyber": "Royaume Cybersécurité",
+    "data": "Continent des données",
+    "cloud": "Royaume Cloud",
+    "game": "Terre du jeu vidéo"
+  },
+  "kingdom_taglines": {
+    "frontend": "Maîtrise les arts de l’illusion",
+    "ai": "Le siège de la sorcellerie neuronale",
+    "cyber": "Défends les coffres cryptographiques",
+    "data": "Déchiffre les runes des données",
+    "cloud": "Forge des citadelles dans les nuages",
+    "game": "Crée des mondes à partir de pixels"
+  },
+  "attributes": {
+    "coding": "Programmation",
+    "problem": "Résolution de problèmes",
+    "knowledge": "Connaissances",
+    "creativity": "Créativité",
+    "communication": "Communication",
+    "consistency": "Régularité",
+    "productivity": "Productivité"
+  },
+  "character": {
+    "level": "Niveau {{level}}",
+    "unclassed": "Sans classe"
+  },
+  "raid": {
+    "reward": "Récompense de victoire :",
+    "prepare": "Voir les combats",
+    "next": "Prochain boss",
+    "time_limit": "{{count}} minutes pour vaincre"
+  },
+  "story": {
+    "eyebrow": "Mode Histoire",
+    "title": "Ta saga",
+    "subtitle": "Un parcours narratif personnalisé, de ton niveau actuel à ton métier de rêve.",
+    "reforge": "Reforger la saga",
+    "forge": "Forger la saga",
+    "awaits": "TA SAGA T’ATTEND",
+    "empty": "Invoque le maître des récits pour créer une histoire liée à ton objectif de carrière et à ton métier de rêve.",
+    "chapter": "Chapitre {{number}}",
+    "active": "En cours",
+    "locked": "Verrouillé",
+    "completed": "Terminé",
+    "unlocked": "Débloqué"
+  },
+  "mentor": {
+    "eyebrow": "L’Oracle",
+    "title": "Mentor IA",
+    "subtitle": "Ton guide, professeur et conseiller de carrière. Ses réponses s’adaptent à ton niveau, ton objectif et tes quêtes.",
+    "empty": "Pose une question à l’Oracle. Par exemple : « Que dois-je apprendre ensuite ? »",
+    "thinking": "L’Oracle réfléchit…",
+    "error": "L’Oracle est indisponible. Réessaie dans un instant.",
+    "placeholder": "Que dois-je apprendre ensuite, Oracle ?",
+    "send": "Envoyer au mentor"
+  },
+  "profile": {
+    "eyebrow": "Profil du héros",
+    "subtitle": "Niveau {{level}} · {{className}} — objectif : {{goal}}.",
+    "goal": "un parcours légendaire",
+    "xp": "XP total",
+    "done": "Quêtes terminées",
+    "streak": "Série",
+    "gold": "Or"
+  },
+  "boss": {
+    "eyebrow": "Les raids",
+    "title": "Combats de boss",
+    "subtitle": "Défis chronométrés et butins légendaires. Tes attributs renforcent chaque attaque.",
+    "slain": "Vaincus",
+    "ready": "Prêt",
+    "hp": "PV",
+    "gold": "Or",
+    "time": "Durée",
+    "retreat": "Reculer",
+    "engage": "Engager le combat",
+    "combat": "En combat",
+    "damage": "Dégâts infligés",
+    "reward": "Récompense",
+    "flee": "Fuir",
+    "strike": "Attaquer"
+  },
+  "skills": {
+    "eyebrow": "La forge de soi",
+    "title": "Arbre de compétences",
+    "subtitle": "Dépense les points gagnés à chaque niveau pour débloquer des talents dans trois branches.",
+    "points": "Points de compétence",
+    "effect": "Effet",
+    "cost": "Coût",
+    "min_level": "Niveau minimum",
+    "need_level": "Niveau {{level}} requis",
+    "prerequisites": "Débloque les prérequis",
+    "need_points": "{{count}} PC requis",
+    "unlock": "Débloquer pour {{count}} PC",
+    "unit": "PC",
+    "branches": {
+      "forge": {
+        "label": "La Forge",
+        "tagline": "Puissance · XP"
+      },
+      "oracle": {
+        "label": "L’Oracle",
+        "tagline": "Sagesse · Vision"
+      },
+      "shadow": {
+        "label": "L’Ombre",
+        "tagline": "Or · Butin"
+      }
+    }
+  },
+  "guild": {
+    "eyebrow": "Fraternité",
+    "title": "Guildes et gloire",
+    "subtitle": "Trouve tes compagnons et compare ton XP à travers les royaumes.",
+    "leave": "Quitter {{name}}",
+    "guilds": "Guildes",
+    "global": "Classement global",
+    "mine": "Ma guilde",
+    "members": "Membres",
+    "yours": "Ta guilde",
+    "switch": "Rejoindre celle-ci",
+    "join": "Rejoindre",
+    "empty": "Aucune guilde",
+    "empty_hint": "Rejoins une guilde pour voir tes compagnons progresser.",
+    "no_heroes": "Aucun héros pour le moment."
+  },
+  "creation": {
+    "eyebrow": "Création du personnage",
+    "title": "FORGE TON HÉROS",
+    "subtitle": "Trois rites : choisis ton destin, nomme ton champion, répartis ta puissance.",
+    "destiny": "CHOISIS TON DESTIN",
+    "destiny_hint": "Ton objectif guide le parcours de l’Oracle.",
+    "champion": "NOMME TON CHAMPION",
+    "champion_hint": "Un héros a besoin d’un nom et d’une classe.",
+    "name": "Nom du héros",
+    "class": "Titre de classe",
+    "dream": "Métier de rêve (facultatif)",
+    "dream_placeholder": "Ingénieur IA dans un laboratoire de recherche",
+    "dream_hint": "Le maître des récits l’utilise pour tisser ta saga.",
+    "power": "RÉPARTIS TA PUISSANCE",
+    "points_hint": "{{total}} points bonus. Chaque attribut commence à {{min}}.",
+    "remaining": "{{count}} points restants",
+    "name_first": "Nomme d’abord ton héros.",
+    "success": "Héros forgé. L’Oracle prépare ton parcours…",
+    "failed": "La création a échoué. Réessaie.",
+    "busy": "L’Oracle tisse ton parcours…",
+    "submit": "Forger et invoquer le parcours",
+    "step": "Étape {{number}}",
+    "increase": "Augmenter : {{name}}",
+    "decrease": "Diminuer : {{name}}"
+  },
+  "goals": {
+    "Fullstack Slayer": "Pourfendeur Fullstack",
+    "AI Engineer": "Ingénieur IA",
+    "Cybersecurity Sentinel": "Sentinelle cybersécurité",
+    "Data Sage": "Sage des données",
+    "Cloud Architect": "Architecte Cloud",
+    "Game Dev Artisan": "Artisan du jeu vidéo"
+  },
+  "goal_blurbs": {
+    "Fullstack Slayer": "Crée de bout en bout : React, API et données.",
+    "AI Engineer": "Maîtrise les modèles IA, le RAG et les agents.",
+    "Cybersecurity Sentinel": "Défends les réseaux et traque les menaces.",
+    "Data Sage": "SQL, pipelines et analyse.",
+    "Cloud Architect": "Conçois des infrastructures dans le cloud.",
+    "Game Dev Artisan": "Forge des mondes interactifs."
+  },
+  "classes": {
+    "Forge Initiate": "Initié de la Forge",
+    "Shadow Architect": "Architecte de l’Ombre",
+    "Neural Scribe": "Scribe neuronal"
+  },
+  "auth": {
+    "forge": "Entre dans la Forge",
+    "google": "Continuer avec Google",
+    "or_email": "ou par email",
+    "signin": "CONNEXION",
+    "signup": "CRÉER MON HÉROS",
+    "email": "Email",
+    "password": "Mot de passe",
+    "wait": "Patiente…",
+    "send": "Envoyer le lien",
+    "enter": "ENTRER",
+    "sent": "Si un compte correspond à cette adresse, tu recevras un lien de récupération. Vérifie aussi les spams.",
+    "back": "Retour à la connexion",
+    "forgot": "Mot de passe oublié ?",
+    "privacy": "Ton aventure, tes données. Elles restent privées.",
+    "confirm_email": "Vérifie tes emails pour confirmer ton compte avant de te connecter.",
+    "created": "Héros créé. Bienvenue dans la forge !",
+    "failed": "Connexion impossible. Réessaie.",
+    "google_failed": "Connexion Google impossible. Réessaie.",
+    "reset_title": "Nouveau mot de passe",
+    "checking": "Vérification du lien…",
+    "confirm_password": "Confirmer le mot de passe",
+    "saving": "Enregistrement…",
+    "save_password": "Enregistrer le mot de passe",
+    "expired": "Le lien est absent ou expiré. Demande un nouveau lien depuis la connexion.",
+    "mismatch": "Les mots de passe ne correspondent pas.",
+    "updated": "Mot de passe mis à jour.",
+    "reset_failed": "Impossible de modifier le mot de passe."
+  },
+  "perks": {
+    "forge_i": {
+      "name": "Apprenti de la Forge",
+      "description": "La Forge accepte ton tribut.",
+      "effect": "+10 % d’XP par quête"
+    },
+    "forge_ii": {
+      "name": "Forgeron",
+      "description": "Les étincelles obéissent à ta volonté.",
+      "effect": "+20 % d’XP par quête"
+    },
+    "forge_iii": {
+      "name": "Maître forgeron",
+      "description": "L’acier chante sous ton marteau.",
+      "effect": "+35 % d’XP par quête"
+    },
+    "forge_iv": {
+      "name": "Seigneur de la Forge",
+      "description": "Tu incarnes la Forge.",
+      "effect": "+50 % d’XP par quête"
+    },
+    "oracle_i": {
+      "name": "Murmure de l’Oracle",
+      "description": "De faibles visions de l’avenir.",
+      "effect": "Affiche 2 quêtes recommandées au lieu de 1"
+    },
+    "oracle_ii": {
+      "name": "Vision de l’Oracle",
+      "description": "L’Oracle trace ton chemin.",
+      "effect": "Affiche 3 quêtes recommandées"
+    },
+    "oracle_iii": {
+      "name": "Voix de l’Oracle",
+      "description": "L’Oracle parle plus fort.",
+      "effect": "Le mentor adapte ses réponses à ton héros"
+    },
+    "oracle_iv": {
+      "name": "Œil de l’Oracle",
+      "description": "Rien n’échappe à ton regard.",
+      "effect": "Affiche la carte d’activité des royaumes"
+    },
+    "shadow_i": {
+      "name": "Coupe-bourse",
+      "description": "Une main habile trouve de l’or.",
+      "effect": "+25 % d’or par quête"
+    },
+    "shadow_ii": {
+      "name": "Lame de l’Ombre",
+      "description": "Le butin sourit aux audacieux.",
+      "effect": "+50 % d’or par quête"
+    },
+    "shadow_iii": {
+      "name": "Fantôme",
+      "description": "Tu traverses les mondes.",
+      "effect": "+75 % d’or et butin de boss amélioré"
+    },
+    "shadow_iv": {
+      "name": "Roi des voleurs",
+      "description": "L’or s’accumule à tes pieds.",
+      "effect": "+100 % d’or par quête"
+    }
+  },
+  "feedback": {
+    "level": "⚡ NIVEAU SUPÉRIEUR — Niveau {{level}}",
+    "level_reward": "+{{xp}} XP · +{{count}} points de compétence",
+    "quest_reward": "Série {{streak}} 🔥 · Butin {{rarity}} obtenu",
+    "achievement": "🏆 Succès : {{name}}",
+    "roadmap": "L’Oracle a forgé {{count}} quêtes",
+    "perk": "Talent débloqué",
+    "perk_hint": "Tes runes brillent davantage.",
+    "victory": "VICTOIRE — +{{xp}} XP",
+    "legendary": "Butin légendaire obtenu",
+    "guild": "Bienvenue dans la guilde",
+    "saga": "Saga forgée — {{title}}",
+    "chapters": "{{count}} chapitres t’attendent",
+    "boost_off": "Boost désactivé",
+    "failed": "L’action a échoué. Réessaie.",
+    "roadmap_failed": "Impossible de générer le parcours. Réessaie.",
+    "unlock_failed": "Impossible de débloquer ce talent.",
+    "boss_failed": "Impossible de commencer le combat.",
+    "attack_failed": "L’attaque a échoué. Réessaie.",
+    "story_failed": "Impossible de générer la saga. Réessaie.",
+    "boost_failed": "Impossible de modifier le boost."
+  },
+  "errors": {
+    "not_found": "Page introuvable",
+    "not_found_hint": "Cette page n’existe pas ou a été déplacée.",
+    "failed": "Cette page n’a pas pu se charger",
+    "failed_hint": "Un problème est survenu. Réessaie ou retourne à l’accueil.",
+    "retry": "Réessayer",
+    "home": "Accueil"
+  },
+  "catalog": {
+    "achievements": {
+      "first_quest": {
+        "name": "Premier Pas",
+        "description": "Complète ta toute première quête"
+      },
+      "quests_10": {
+        "name": "Aventurier",
+        "description": "Termine 10 quêtes"
+      },
+      "quests_50": {
+        "name": "Vétéran",
+        "description": "Termine 50 quêtes"
+      },
+      "streak_7": {
+        "name": "Flamme Vive",
+        "description": "Maintiens une série de 7 jours"
+      },
+      "streak_30": {
+        "name": "Brasier Éternel",
+        "description": "Maintiens une série de 30 jours"
+      },
+      "level_10": {
+        "name": "Niveau 10",
+        "description": "Atteins le niveau 10"
+      },
+      "level_25": {
+        "name": "Niveau 25",
+        "description": "Atteins le niveau 25"
+      },
+      "level_50": {
+        "name": "Niveau 50",
+        "description": "Atteins le niveau 50 — le Maître"
+      },
+      "boss_slayer": {
+        "name": "Tueur de Boss",
+        "description": "Vaincs ton premier boss"
+      },
+      "boss_master": {
+        "name": "Maître des Boss",
+        "description": "Vaincs 5 boss différents"
+      },
+      "chapter_1": {
+        "name": "Premier Chapitre",
+        "description": "Termine le chapitre I de ta saga"
+      },
+      "guild_founder": {
+        "name": "Compagnon de Guilde",
+        "description": "Rejoins une guilde"
+      },
+      "gold_hoarder": {
+        "name": "Trésorier",
+        "description": "Accumule 1000 pièces d’or"
+      },
+      "perk_master": {
+        "name": "Maître des Arts",
+        "description": "Débloque 3 talents"
+      },
+      "shopaholic": {
+        "name": "Marchand Curieux",
+        "description": "Effectue ton premier achat à la boutique"
+      }
+    },
+    "shop": {
+      "boost_xp_15": {
+        "name": "Élixir de Vision",
+        "description": "+50 % d’XP sur ta prochaine quête"
+      },
+      "boost_xp_30": {
+        "name": "Potion d’Illumination",
+        "description": "+100 % d’XP sur ta prochaine quête"
+      },
+      "boost_gold_15": {
+        "name": "Sceau d’Or",
+        "description": "+50 % d’or sur ta prochaine quête"
+      },
+      "boost_gold_30": {
+        "name": "Bénédiction Aurique",
+        "description": "+100 % d’or sur ta prochaine quête"
+      },
+      "title_forgeron": {
+        "name": "Titre : Le Forgeron",
+        "description": "Affiche le titre « Le Forgeron » sous ton nom"
+      },
+      "title_oracle": {
+        "name": "Titre : L’Oracle Mineur",
+        "description": "Affiche le titre « L’Oracle Mineur » sous ton nom"
+      },
+      "title_shadow": {
+        "name": "Titre : Marcheur des Ombres",
+        "description": "Affiche le titre « Marcheur des Ombres » sous ton nom"
+      },
+      "title_legend": {
+        "name": "Titre : Légende",
+        "description": "Affiche le titre « Légende » sous ton nom"
+      }
+    },
+    "bosses": {
+      "bug-hydra": "Un serpent d’états périmés et de rendus infinis. Tranche un bug, deux autres surgissent.",
+      "null-wraith": "Il murmure undefined dans les réponses de ton modèle. Bannis-le avec des protections typées.",
+      "cipher-lich": "Maître des failles oubliées. Terrasse-le pour obtenir la Couronne des Zero-Days.",
+      "schema-titan": "Colosse à huit bras qui lance des rochers de migration. Dompte-le avec les formes normales.",
+      "region-leviathan": "Il s’éveille quand la latence grimpe. Chaque tentacule est une zone mal configurée.",
+      "lag-demon": "Il dévore les images. Triomphe en maîtrisant la boucle à 60 images par seconde."
+    }
+  }
+}

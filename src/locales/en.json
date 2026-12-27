@@ -1,0 +1,640 @@
+{
+  "nav": {
+    "open": "Open navigation",
+    "world_map": "World Map",
+    "story": "Story Mode",
+    "quests": "Quest Board",
+    "skill_tree": "Skill Tree",
+    "boss_battles": "Boss Battles",
+    "mentor": "AI Mentor",
+    "history": "Saga Timeline",
+    "guilds": "Guilds",
+    "inventory": "Inventory",
+    "achievements": "Achievements",
+    "analytics": "Analytics",
+    "shop": "Shop",
+    "settings": "Settings",
+    "profile": "Profile"
+  },
+  "topbar": {
+    "level": "Level",
+    "xp_to_next": "XP to next",
+    "streak": "STREAK",
+    "notifications": "Notifications",
+    "sign_out": "Sign out"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "buy": "Buy",
+    "owned": "Owned",
+    "locked": "Locked",
+    "unlocked": "Unlocked",
+    "loading": "Loading…"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Customize your hero, language, and privacy.",
+    "account": "Account",
+    "display_name": "Display name",
+    "career_goal": "Career goal",
+    "dream_job": "Dream job",
+    "language": "Language",
+    "notifications": "Notifications",
+    "mentor_memory": "Mentor Memory",
+    "clear_memory": "Clear Oracle memory",
+    "danger_zone": "Danger Zone",
+    "delete_account": "Delete my account",
+    "delete_confirm": "Are you absolutely sure? This action cannot be undone.",
+    "saved": "Profile updated",
+    "memory_cleared": "Memory cleared",
+    "memory_failed": "Unable to clear memory. Try again.",
+    "deleted": "Account deleted. Farewell, traveler.",
+    "delete_failed": "Unable to delete account",
+    "eyebrow": "Personal Forge",
+    "memory_empty": "The Oracle has no memories yet.",
+    "tour_title": "Guided Tour",
+    "tour_description": "Rediscover CareerQuest step by step.",
+    "restart_tour": "Restart Tour",
+    "delete_warning": "Deletion permanently erases your hero, saga and all loot. This cannot be undone.",
+    "notif_types": {
+      "level_up": "Level up",
+      "achievement": "Achievement unlocked",
+      "boss": "Boss defeated",
+      "chapter": "Chapter completed",
+      "perk": "Perk unlocked"
+    }
+  },
+  "shop": {
+    "title": "Gold Shop",
+    "subtitle": "Trade your gold for boosts, titles and rare relics.",
+    "price": "Price",
+    "insufficient": "Not enough gold",
+    "eyebrow": "Relic Market",
+    "success": "Purchase complete — glory to you",
+    "failed": "Purchase failed",
+    "equip": "Equip",
+    "unequip": "Equipped",
+    "kinds": {
+      "boost": "Boost",
+      "title": "Title",
+      "cosmetic": "Cosmetic"
+    }
+  },
+  "achievements": {
+    "title": "Achievements",
+    "subtitle": "Trace your legendary ascent.",
+    "unlocked": "{{count}} / {{total}} unlocked",
+    "eyebrow": "Hall of Fame"
+  },
+  "analytics": {
+    "title": "Analytics",
+    "subtitle": "Visualize your progress over time.",
+    "eyebrow": "The Book of Numbers",
+    "daily": "Daily XP · 30 days",
+    "cumulative": "Cumulative XP",
+    "kingdoms": "Quests by Kingdom",
+    "empty": "No completed quests.",
+    "heatmap": "Activity · 90 days"
+  },
+  "quests": {
+    "eyebrow": "Quest Board",
+    "title": "Accept your next mission",
+    "subtitle": "Daily, weekly, and legendary quests. Every completion forges new XP, loot, and reputation.",
+    "regenerate": "Regenerate Roadmap",
+    "recommended": "Next Recommended",
+    "roadmap_progress": "Roadmap Progress",
+    "active": "Active",
+    "ready": "Ready",
+    "done": "Done",
+    "oracle_hint": "The Oracle's roadmap is dynamic. Regenerate when your goal shifts.",
+    "advance": "Progress",
+    "claim": "Claim",
+    "percent_complete": "{{count}}% complete",
+    "tier": "Tier",
+    "active_title": "Active Quests",
+    "empty": "No active quests. Generate your roadmap to summon your destiny.",
+    "progress": "Progress",
+    "open_count": "{{count}} open",
+    "open": "Open",
+    "ready_claim": "Ready to claim",
+    "heatmap": "Kingdom activity"
+  },
+  "inventory": {
+    "eyebrow": "The Vault",
+    "title": "Inventory",
+    "subtitle": "Trophies from slain quests, and boost potions you can equip — only one boost active at a time.",
+    "active_boost": "Active Boost",
+    "deactivate": "Deactivate",
+    "empty_title": "Empty Vault",
+    "empty": "Complete an active quest to forge your first trophy or drop a boost.",
+    "all": "All",
+    "trophies": "Trophies",
+    "boosts": "Boosts",
+    "active": "Active",
+    "activate": "Activate"
+  },
+  "rarity": {
+    "common": "Common",
+    "rare": "Rare",
+    "epic": "Epic",
+    "legendary": "Legendary"
+  },
+  "history": {
+    "eyebrow": "Saga Timeline",
+    "title": "Your hero's chronicle",
+    "subtitle": "Every XP gain, claim, and reward — etched in the forge.",
+    "total_xp": "Total XP",
+    "claims": "Quests Claimed",
+    "levels": "Level-Ups",
+    "gold": "Gold Balance Changes",
+    "chronicle": "Chronicle",
+    "empty": "No deeds yet. Claim a quest to write your first chapter.",
+    "entries": "{{count}} entries",
+    "quest_claimed": "Quest Claimed",
+    "level_up": "Level Up",
+    "boss_victory": "Boss defeated",
+    "achievement": "Achievement",
+    "perk_unlock": "Perk unlocked",
+    "shop_purchase": "Purchase"
+  },
+  "shell": {
+    "forge": "Forge of Heroes",
+    "my_profile": "My Profile",
+    "customize": "Customize my hero",
+    "daily_flame": "Daily Flame",
+    "days": "{{count}} days",
+    "ignite": "Complete a quest to ignite",
+    "keep_flame": "Stay daily to keep the flame"
+  },
+  "notifications": {
+    "mark_all": "Mark all read",
+    "empty": "No new prophecies."
+  },
+  "tour": {
+    "steps": {
+      "step0": {
+        "title": "Welcome to CareerQuest",
+        "body": "Your career journey becomes an RPG. Each kingdom represents a field to conquer — Frontend, AI, Cloud, Cybersecurity… Your career is your adventure."
+      },
+      "step1": {
+        "title": "Story Mode",
+        "body": "The Oracle weaves an epic story from your career goal and dream job. Each chapter brings you closer to your destiny."
+      },
+      "step2": {
+        "title": "Quest Board",
+        "body": "Your daily missions. Complete them to earn XP, gold and unlock perks. Your next recommended objective is highlighted."
+      },
+      "step3": {
+        "title": "Skill Tree",
+        "body": "Invest your skill points to strengthen your hero and unlock new possibilities."
+      },
+      "step4": {
+        "title": "Boss Battles",
+        "body": "Challenge legendary bosses to prove your mastery. Major rewards, rare loot and unique titles await."
+      },
+      "step5": {
+        "title": "The Oracle (AI Mentor)",
+        "body": "Your AI mentor remembers you. Ask questions and request advice. It adapts its replies to your journey."
+      },
+      "step6": {
+        "title": "Inventory & Shop",
+        "body": "Collect loot, boosts and titles. Activate one boost at a time to increase your XP or gold gains."
+      },
+      "step7": {
+        "title": "Ready to forge your destiny?",
+        "body": "Follow your progress through Analytics and Achievements. Your saga starts now. Make it legendary."
+      }
+    },
+    "cta": {
+      "action0": "View my story",
+      "action1": "Open Quest Board",
+      "action2": "View Skill Tree",
+      "action3": "Challenge a boss",
+      "action4": "Talk to the Oracle",
+      "action5": "Open Inventory"
+    },
+    "skip": "Skip",
+    "back": "Back",
+    "start": "Start",
+    "next": "Next",
+    "close": "Close Tour",
+    "step": "Step {{count}}"
+  },
+  "world": {
+    "welcome": "Welcome back, {{name}}",
+    "title": "World Director",
+    "subtitle": "Select a realm to continue your ascension. Each kingdom forges different skills.",
+    "adventurer": "Adventurer",
+    "sealed": "Sealed until Level {{level}}",
+    "conquered": "Conquered",
+    "mastery": "{{count}}% mastery",
+    "enter": "Enter",
+    "domain": "Domain {{number}}",
+    "recent": "Recent drops",
+    "empty": "No loot yet. Complete a quest to forge your first trophy."
+  },
+  "kingdoms": {
+    "frontend": "Frontend Kingdom",
+    "ai": "AI Empire",
+    "cyber": "Cybersecurity Realm",
+    "data": "Data Continent",
+    "cloud": "Cloud Kingdom",
+    "game": "Game Dev Land"
+  },
+  "kingdom_taglines": {
+    "frontend": "Master the arts of illusion",
+    "ai": "The seat of neural sorcery",
+    "cyber": "Defend the cryptographic vaults",
+    "data": "Read the runes of insight",
+    "cloud": "Forge skyborne citadels",
+    "game": "Shape worlds from pixel ore"
+  },
+  "attributes": {
+    "coding": "Coding",
+    "problem": "Problem Solving",
+    "knowledge": "Knowledge",
+    "creativity": "Creativity",
+    "communication": "Communication",
+    "consistency": "Consistency",
+    "productivity": "Productivity"
+  },
+  "character": {
+    "level": "Level {{level}}",
+    "unclassed": "Unclassed"
+  },
+  "raid": {
+    "reward": "Victory reward:",
+    "prepare": "View battles",
+    "next": "Next boss",
+    "time_limit": "{{count}} minutes to win"
+  },
+  "story": {
+    "eyebrow": "Story Mode",
+    "title": "Your Saga",
+    "subtitle": "A personalized story-driven path from your current level to your dream job.",
+    "reforge": "Reforge Saga",
+    "forge": "Forge Saga",
+    "awaits": "YOUR SAGA AWAITS",
+    "empty": "Summon the Loremaster to weave a chaptered narrative tied to your career goal and dream job.",
+    "chapter": "Chapter {{number}}",
+    "active": "Active",
+    "locked": "Locked",
+    "completed": "Completed",
+    "unlocked": "Unlocked"
+  },
+  "mentor": {
+    "eyebrow": "The Oracle",
+    "title": "AI Mentor",
+    "subtitle": "Your guide, teacher, and career advisor. Replies adapt to your level, goal, and quests.",
+    "empty": "Ask the Oracle anything. Try: “What should I learn next?”",
+    "thinking": "The Oracle is channeling…",
+    "error": "The Oracle is unavailable. Please try again shortly.",
+    "placeholder": "What should I learn next, Oracle?",
+    "send": "Send to mentor"
+  },
+  "profile": {
+    "eyebrow": "Hero Profile",
+    "subtitle": "Level {{level}} · {{className}} — pursuing {{goal}}.",
+    "goal": "a legendary path",
+    "xp": "Total XP",
+    "done": "Quests Done",
+    "streak": "Streak",
+    "gold": "Gold"
+  },
+  "boss": {
+    "eyebrow": "The Raids",
+    "title": "Boss Battles",
+    "subtitle": "Timed challenges and legendary loot. Your attribute scores fuel every strike.",
+    "slain": "Slain",
+    "ready": "Ready",
+    "hp": "HP",
+    "gold": "Gold",
+    "time": "Time",
+    "retreat": "Retreat",
+    "engage": "Engage",
+    "combat": "In Combat",
+    "damage": "Damage Dealt",
+    "reward": "Reward",
+    "flee": "Flee",
+    "strike": "Strike"
+  },
+  "skills": {
+    "eyebrow": "The Forge of Self",
+    "title": "Skill Tree",
+    "subtitle": "Spend skill points earned at every level to unlock perks across three branches.",
+    "points": "Skill Points",
+    "effect": "Effect",
+    "cost": "Cost",
+    "min_level": "Min Level",
+    "need_level": "Need Level {{level}}",
+    "prerequisites": "Unlock prerequisites",
+    "need_points": "Need {{count}} SP",
+    "unlock": "Unlock for {{count}} SP",
+    "unit": "SP",
+    "branches": {
+      "forge": {
+        "label": "The Forge",
+        "tagline": "Power · XP"
+      },
+      "oracle": {
+        "label": "The Oracle",
+        "tagline": "Wisdom · Vision"
+      },
+      "shadow": {
+        "label": "The Shadow",
+        "tagline": "Coin · Loot"
+      }
+    }
+  },
+  "guild": {
+    "eyebrow": "Brotherhood",
+    "title": "Guilds & Glory",
+    "subtitle": "Find your party. Compare your XP across the realms.",
+    "leave": "Leave {{name}}",
+    "guilds": "Guilds",
+    "global": "Global",
+    "mine": "My Guild",
+    "members": "Members",
+    "yours": "Your Guild",
+    "switch": "Switch Here",
+    "join": "Join",
+    "empty": "No guild yet",
+    "empty_hint": "Join one from the Guilds tab to see your party climb.",
+    "no_heroes": "No heroes yet."
+  },
+  "creation": {
+    "eyebrow": "Character Creation",
+    "title": "FORGE YOUR HERO",
+    "subtitle": "Three rites: choose your destiny, name your champion, distribute your power.",
+    "destiny": "CHOOSE YOUR DESTINY",
+    "destiny_hint": "Your goal seeds the Oracle’s roadmap.",
+    "champion": "NAME YOUR CHAMPION",
+    "champion_hint": "A hero needs a name and a class.",
+    "name": "Hero name",
+    "class": "Class title",
+    "dream": "Dream job (optional)",
+    "dream_placeholder": "Senior AI Engineer at a research lab",
+    "dream_hint": "Used by the Loremaster to weave your Story Mode saga.",
+    "power": "DISTRIBUTE YOUR POWER",
+    "points_hint": "{{total}} bonus points. Each stat starts at {{min}}.",
+    "remaining": "{{count}} points remaining",
+    "name_first": "Name your hero first.",
+    "success": "Hero forged. The Oracle is divining your path…",
+    "failed": "Forge failed. Please retry.",
+    "busy": "Oracle weaving…",
+    "submit": "Forge & Summon Roadmap",
+    "step": "Step {{number}}",
+    "increase": "Increase: {{name}}",
+    "decrease": "Decrease: {{name}}"
+  },
+  "goals": {
+    "Fullstack Slayer": "Fullstack Slayer",
+    "AI Engineer": "AI Engineer",
+    "Cybersecurity Sentinel": "Cybersecurity Sentinel",
+    "Data Sage": "Data Sage",
+    "Cloud Architect": "Cloud Architect",
+    "Game Dev Artisan": "Game Dev Artisan"
+  },
+  "goal_blurbs": {
+    "Fullstack Slayer": "Build worlds end-to-end. React, APIs, databases.",
+    "AI Engineer": "Wield LLMs, embeddings, RAG, agents.",
+    "Cybersecurity Sentinel": "Defend networks. Hunt threats.",
+    "Data Sage": "SQL, pipelines, insight.",
+    "Cloud Architect": "Design skyborne infrastructure.",
+    "Game Dev Artisan": "Forge interactive worlds."
+  },
+  "classes": {
+    "Forge Initiate": "Forge Initiate",
+    "Shadow Architect": "Shadow Architect",
+    "Neural Scribe": "Neural Scribe"
+  },
+  "auth": {
+    "forge": "Enter the Forge",
+    "google": "Continue with Google",
+    "or_email": "or by email",
+    "signin": "SIGN IN",
+    "signup": "CREATE MY HERO",
+    "email": "Email",
+    "password": "Password",
+    "wait": "Please wait…",
+    "send": "Send recovery link",
+    "enter": "ENTER",
+    "sent": "If an account matches this address, you will receive a recovery link. Check your spam folder too.",
+    "back": "Back to sign in",
+    "forgot": "Forgot password?",
+    "privacy": "Your adventure, your data. It stays private.",
+    "confirm_email": "Check your email to confirm your account before signing in.",
+    "created": "Hero created. Welcome to the forge!",
+    "failed": "Unable to sign in. Please retry.",
+    "google_failed": "Unable to sign in with Google. Please retry.",
+    "reset_title": "New password",
+    "checking": "Checking the link…",
+    "confirm_password": "Confirm password",
+    "saving": "Saving…",
+    "save_password": "Save password",
+    "expired": "The link is missing or expired. Request a new link from sign in.",
+    "mismatch": "The passwords do not match.",
+    "updated": "Password updated.",
+    "reset_failed": "Unable to update the password."
+  },
+  "perks": {
+    "forge_i": {
+      "name": "Apprentice of the Forge",
+      "description": "The Forge accepts your tribute.",
+      "effect": "+10% XP on every quest"
+    },
+    "forge_ii": {
+      "name": "Smith of the Forge",
+      "description": "Sparks bend to your will.",
+      "effect": "+20% XP on every quest"
+    },
+    "forge_iii": {
+      "name": "Master Smith",
+      "description": "Steel sings under your hammer.",
+      "effect": "+35% XP on every quest"
+    },
+    "forge_iv": {
+      "name": "Forgelord",
+      "description": "You ARE the Forge.",
+      "effect": "+50% XP on every quest"
+    },
+    "oracle_i": {
+      "name": "Whisper of the Oracle",
+      "description": "Faint visions of what comes next.",
+      "effect": "Show 2 recommended quests instead of 1"
+    },
+    "oracle_ii": {
+      "name": "Vision of the Oracle",
+      "description": "The Oracle marks your path.",
+      "effect": "Show 3 recommended quests"
+    },
+    "oracle_iii": {
+      "name": "Voice of the Oracle",
+      "description": "The Oracle speaks louder in the Mentor.",
+      "effect": "Mentor replies adapt deeper to your build"
+    },
+    "oracle_iv": {
+      "name": "Eye of the Oracle",
+      "description": "Nothing escapes your sight.",
+      "effect": "All quests show kingdom heatmap"
+    },
+    "shadow_i": {
+      "name": "Cutpurse",
+      "description": "A clever hand finds coin.",
+      "effect": "+25% Gold on every quest"
+    },
+    "shadow_ii": {
+      "name": "Shadowblade",
+      "description": "Loot favors the bold.",
+      "effect": "+50% Gold on every quest"
+    },
+    "shadow_iii": {
+      "name": "Phantom",
+      "description": "You move between worlds.",
+      "effect": "+75% Gold + Boss loot upgraded"
+    },
+    "shadow_iv": {
+      "name": "King of Thieves",
+      "description": "Coin pools around your feet.",
+      "effect": "+100% Gold on every quest"
+    }
+  },
+  "feedback": {
+    "level": "⚡ LEVEL UP — Level {{level}}",
+    "level_reward": "+{{xp}} XP · +{{count}} skill points",
+    "quest_reward": "Streak {{streak}} 🔥 · {{rarity}} loot acquired",
+    "achievement": "🏆 Achievement: {{name}}",
+    "roadmap": "The Oracle forged {{count}} quests",
+    "perk": "Perk unlocked",
+    "perk_hint": "Your runes glow brighter.",
+    "victory": "VICTORY — +{{xp}} XP",
+    "legendary": "Legendary loot acquired",
+    "guild": "Welcome to the guild",
+    "saga": "Saga forged — {{title}}",
+    "chapters": "{{count}} chapters await",
+    "boost_off": "Boost deactivated",
+    "failed": "The action failed. Please retry.",
+    "roadmap_failed": "Unable to generate the roadmap. Please retry.",
+    "unlock_failed": "Unable to unlock this perk.",
+    "boss_failed": "Unable to start the battle.",
+    "attack_failed": "Attack failed. Please retry.",
+    "story_failed": "Unable to generate the saga. Please retry.",
+    "boost_failed": "Unable to change the boost."
+  },
+  "errors": {
+    "not_found": "Page not found",
+    "not_found_hint": "The page you're looking for doesn't exist or has been moved.",
+    "failed": "This page didn't load",
+    "failed_hint": "Something went wrong. Try again or head back home.",
+    "retry": "Try again",
+    "home": "Home"
+  },
+  "catalog": {
+    "achievements": {
+      "first_quest": {
+        "name": "First Step",
+        "description": "Complete your very first quest"
+      },
+      "quests_10": {
+        "name": "Adventurer",
+        "description": "Complete 10 quests"
+      },
+      "quests_50": {
+        "name": "Veteran",
+        "description": "Complete 50 quests"
+      },
+      "streak_7": {
+        "name": "Living Flame",
+        "description": "Keep a 7-day streak"
+      },
+      "streak_30": {
+        "name": "Eternal Blaze",
+        "description": "Keep a 30-day streak"
+      },
+      "level_10": {
+        "name": "Level 10",
+        "description": "Reach level 10"
+      },
+      "level_25": {
+        "name": "Level 25",
+        "description": "Reach level 25"
+      },
+      "level_50": {
+        "name": "Level 50",
+        "description": "Reach level 50 — the Master"
+      },
+      "boss_slayer": {
+        "name": "Boss Slayer",
+        "description": "Defeat your first boss"
+      },
+      "boss_master": {
+        "name": "Boss Master",
+        "description": "Defeat 5 different bosses"
+      },
+      "chapter_1": {
+        "name": "First Chapter",
+        "description": "Complete chapter I of your saga"
+      },
+      "guild_founder": {
+        "name": "Guild Companion",
+        "description": "Join a guild"
+      },
+      "gold_hoarder": {
+        "name": "Treasurer",
+        "description": "Amass 1,000 gold"
+      },
+      "perk_master": {
+        "name": "Master of Arts",
+        "description": "Unlock 3 perks"
+      },
+      "shopaholic": {
+        "name": "Curious Merchant",
+        "description": "Make your first shop purchase"
+      }
+    },
+    "shop": {
+      "boost_xp_15": {
+        "name": "Elixir of Vision",
+        "description": "+50% XP on your next quest"
+      },
+      "boost_xp_30": {
+        "name": "Potion of Enlightenment",
+        "description": "+100% XP on your next quest"
+      },
+      "boost_gold_15": {
+        "name": "Golden Seal",
+        "description": "+50% gold on your next quest"
+      },
+      "boost_gold_30": {
+        "name": "Auric Blessing",
+        "description": "+100% gold on your next quest"
+      },
+      "title_forgeron": {
+        "name": "Title: Le Forgeron",
+        "description": "Shows the title “Le Forgeron” under your name"
+      },
+      "title_oracle": {
+        "name": "Title: L’Oracle Mineur",
+        "description": "Shows the title “L’Oracle Mineur” under your name"
+      },
+      "title_shadow": {
+        "name": "Title: Marcheur des Ombres",
+        "description": "Shows the title “Marcheur des Ombres” under your name"
+      },
+      "title_legend": {
+        "name": "Title: Légende",
+        "description": "Shows the title “Légende” under your name"
+      }
+    },
+    "bosses": {
+      "bug-hydra": "A serpent of stale state and infinite re-renders. Cut one bug, two more emerge.",
+      "null-wraith": "It whispers undefined into your model outputs. Banish it with type-safe wards.",
+      "cipher-lich": "Master of forgotten exploits. Defeat him to claim the Crown of Zero-Days.",
+      "schema-titan": "Eight-armed colossus that hurls migration boulders. Tame him with normalized forms.",
+      "region-leviathan": "Awakens when latency spikes. Each tentacle is a misconfigured AZ.",
+      "lag-demon": "Devours frames. Defeat by mastering the loop of 60fps."
+    }
+  }
+}
